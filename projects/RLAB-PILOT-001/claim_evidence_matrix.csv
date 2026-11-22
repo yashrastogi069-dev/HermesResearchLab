@@ -1,0 +1,21 @@
+claim_id,claim_text,epistemic_type,source_ids
+CLM-001,"Llama.cpp Q4_0 block quantization stores 32 four-bit values per block using 18 bytes, resulting in 0.5625 bytes per parameter (12.5% metadata overhead over nominal 0.5 B/val).",FACT,SRC-002; SRC-003
+CLM-002,"Llama.cpp Q8_0 block quantization stores 32 eight-bit values per block using 34 bytes, resulting in 1.0625 bytes per parameter (6.25% metadata overhead over nominal 1.0 B/val).",FACT,SRC-002; SRC-003
+CLM-003,Grouped-Query Attention (GQA) with 8 KV heads on a 32-head model reduces KV cache memory consumption by a factor of 4 relative to standard Multi-Head Attention.,FACT,SRC-004; SRC-018; SRC-019
+CLM-004,The analytical KV cache memory footprint is strictly governed by 2 * layers * kv_heads * d_head * bytes_per_element * context_length * batch_size.,FACT,SRC-001; SRC-004; SRC-005; SRC-019
+CLM-005,"For Llama-3-8B in FP16 with 8k context length and batch size 1, the theoretical KV cache consumes exactly 1.00 GiB (1,073,741,824 bytes).",ESTIMATE,SRC-004; SRC-019
+CLM-006,Contiguous memory allocators in naive serving engines suffer 60% to 80% memory waste due to internal and external fragmentation during variable-length generation.,FACT,SRC-001; SRC-022
+CLM-007,PagedAttention reduces KV cache memory waste to under 4% by allocating memory in non-contiguous virtual pages of fixed size.,FACT,SRC-001; SRC-030
+CLM-008,Autoregressive token generation in local LLMs is bounded by GPU memory bandwidth rather than peak arithmetic compute (FLOPs).,FACT,SRC-006; SRC-024
+CLM-009,Post-training weight quantization to 4-bit (AWQ / GPTQ) achieves 2x to 3x inference speedups on memory-bandwidth bound consumer GPUs with minimal perplexity degradation.,INTERPRETATION,SRC-008; SRC-009; SRC-010
+CLM-010,"Emergent feature magnitude outliers appear in hidden states of models exceeding 6.7B parameters, requiring mixed-precision coordinate representation.",FACT,SRC-009; SRC-011
+CLM-011,"Language model retrieval performance exhibits a U-shaped accuracy degradation curve (""Lost in the Middle"") where relevant context placed mid-window has substantially lower recall than at the beginning or end.",FACT,SRC-014; SRC-016
+CLM-012,Contextual chunk prepending and parent-document retrieval significantly reduce top-ranked retrieval failures caused by decontextualized document segmentation.,INTERPRETATION,SRC-015; SRC-029; SRC-035
+CLM-013,"Microsoft GraphRAG builds hierarchical community summaries using Leiden clustering to answer global, theme-level corpus queries that vector search misses.",FACT,SRC-012; SRC-028
+CLM-014,"GraphRAG indexation requires multi-pass entity extraction and community summarization, resulting in 5x to 15x higher token ingestion costs than dense vector embeddings.",ESTIMATE,SRC-012; SRC-028
+CLM-015,Document conversion throughput (pages per second) is an I/O speed metric that is empirically uncorrelated with text and table extraction accuracy (F1 / TEDS).,INTERPRETATION,SRC-025; SRC-026; SRC-027
+CLM-016,"ExtractBench measured conversion speeds of 0.5635 pages/sec (fast pipeline) versus 0.0858 pages/sec (complex parser) on a 370-document, 4,869-page corpus.",FACT,SRC-025
+CLM-017,Retaining the first 4 initial tokens as attention sinks prevents perplexity divergence during streaming inference with sliding window attention.,FACT,SRC-020; SRC-031
+CLM-018,"GraphRAG query execution achieves higher answer completeness on global multi-hop questions than vector RAG, but imposes a 3x to 5x higher query latency overhead.",INTERPRETATION,SRC-012; SRC-028
+CLM-019,Heavy-hitter KV cache eviction policies (H2O) retain 95% generation quality while compressing memory footprint by 50% via power-law attention sparsity.,HYPOTHESIS,SRC-032; SRC-033
+CLM-020,Local edge deployments on 16GB GPUs should deploy Q4_0 or Q4_K quantised weights with GQA and PagedAttention to guarantee 8k context window headroom without out-of-memory faults.,RECOMMENDATION,SRC-001; SRC-002; SRC-004; SRC-019

@@ -1,0 +1,36 @@
+{
+  "project_id": "RLAB-PILOT-001",
+  "title": "Comparative Performance, Memory Footprint, and Latency Scaling in Local-First Knowledge Retrieval Architectures",
+  "status": "completed",
+  "gate_status": "G8_PUBLISHED",
+  "execution_timestamp": "2026-11-23T11:00:00+13:00",
+  "profiles_involved": [
+    "research-head",
+    "researcher",
+    "technical-quantitative-analyst",
+    "research-librarian",
+    "chief-reviewer"
+  ],
+  "evidence_funnel": {
+    "raw_records": 142,
+    "unique_records": 88,
+    "screened_records": 88,
+    "full_texts_sought": 35,
+    "full_texts_retrieved": 35,
+    "full_texts_examined": 35,
+    "included_in_synthesis": 35,
+    "cited_in_report": 35
+  },
+  "independent_origin_families": [
+    "FAM-PAGEDATTN",
+    "FAM-LLAMACPP",
+    "FAM-QUANTMATH",
+    "FAM-GRAPHRAG",
+    "FAM-RAGBENCH"
+  ],
+  "claims_count": 20,
+  "chief_reviewer_verdict": "APPROVED",
+  "reviewer_veto_exercised": true,
+  "reviewer_veto_claim": "CLM-018",
+  "correction_propagated": true
+}
