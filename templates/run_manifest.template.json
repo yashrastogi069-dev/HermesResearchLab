@@ -1,0 +1,42 @@
+{
+  "project_id": "PROJECT_ID",
+  "project_title": "Project Title",
+  "execution_timestamp_utc": "YYYY-MM-DDTHH:MM:SSZ",
+  "orchestrator": {
+    "profile": "research-head",
+    "model": "gemini-3.8-flash-high",
+    "runtime": "Hermes Agent Bot Mode (Windows)"
+  },
+  "participating_agents": [
+    {
+      "profile": "researcher",
+      "type": "permanent_bot",
+      "workstream": "Academic Literature Review",
+      "delivery_id": "delivery_hash_here",
+      "output_file": "projects/PROJECT_ID/findings_researcher.md"
+    }
+  ],
+  "resource_accounting": {
+    "total_turns": 12,
+    "total_search_queries": 24,
+    "full_text_documents_retrieved": 14,
+    "execution_failures_and_retries": 0,
+    "estimated_cost_usd": 0.00
+  },
+  "quality_gates_passed": [
+    "Gate 0: Assignment Intake",
+    "Gate 1: Research Charter & Strategy",
+    "Gate 2: Evidence Acquisition & Saturation",
+    "Gate 3: Source Identity & Canonicalization",
+    "Gate 4: Source Accessibility & Liveness",
+    "Gate 5: Mathematical & Benchmark Card Derivation",
+    "Gate 6: Referential & Matrix Integrity",
+    "Gate 7: Independent Adversarial Peer Review",
+    "Gate 8: Publication Release & Archival"
+  ],
+  "provenance_hash_manifest": {
+    "report.md": "sha256_hash_here",
+    "sources.json": "sha256_hash_here",
+    "claim_evidence_matrix.csv": "sha256_hash_here"
+  }
+}

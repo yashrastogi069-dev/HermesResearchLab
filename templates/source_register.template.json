@@ -1,0 +1,26 @@
+[
+  {
+    "source_id": "SRC-001",
+    "citekey": "author2026title",
+    "title": "Canonical Title of Primary Source",
+    "authors": [
+      {
+        "family": "AuthorSurname",
+        "given": "GivenNames"
+      }
+    ],
+    "doi": "10.1000/182",
+    "url": "https://doi.org/10.1000/182",
+    "publisher": "Publisher or Journal Name",
+    "publication_date": "2026-01-15",
+    "accessed_date": "2026-11-23",
+    "source_type": "peer_reviewed_original_study",
+    "peer_reviewed": true,
+    "relevant_claims": [
+      "CLM-001",
+      "CLM-002"
+    ],
+    "reliability_assessment": "High: Peer-reviewed experimental study with open code and reproducible benchmarks.",
+    "limitations": "Tested exclusively on A100 SXM4 80GB GPUs; edge device performance unverified."
+  }
+]
