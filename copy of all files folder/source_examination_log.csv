@@ -1,0 +1,89 @@
+canonical_id,source_id,title,origin_family,screened_status,exclusion_reason,full_text_sought,full_text_retrieved,full_text_examined,cited_in_report
+CANON-001,SRC-001,Efficient Memory Management for Large Language Model Serving with PagedAttention,FAM-PAGEDATTN,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-002,SRC-002,llama.cpp: Inference of LLaMA model in pure C/C++,FAM-LLAMACPP,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-003,SRC-003,GGUF Specification and Quantization Typology,FAM-LLAMACPP,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-004,SRC-004,GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-005,SRC-005,Fast Transformer Decoding: One Write-Head is All You Need,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-006,SRC-006,FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness,FAM-PAGEDATTN,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-007,SRC-007,FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning,FAM-PAGEDATTN,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-008,SRC-008,GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-009,SRC-009,AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-010,SRC-010,QLoRA: Efficient Finetuning of Quantized LLMs,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-011,SRC-011,LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-012,SRC-012,From Local to Global: A Graph RAG Approach to Query-Focused Summarization,FAM-GRAPHRAG,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-013,SRC-013,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-014,SRC-014,Lost in the Middle: How Language Models Use Long Contexts,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-015,SRC-015,Seven Failure Points When Engineering a Retrieval Augmented Generation System,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-016,SRC-016,Benchmarking Large Language Models in Retrieval-Augmented Generation,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-017,SRC-017,Enabling Large Language Models to Generate Text with Citations,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-018,SRC-018,Llama 2: Open Foundation and Fine-Tuned Chat Models,FAM-LLAMACPP,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-019,SRC-019,The Llama 3 Herd of Models,FAM-LLAMACPP,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-020,SRC-020,Mistral 7B,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-021,SRC-021,Mixtral of Experts,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-022,SRC-022,FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU,FAM-PAGEDATTN,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-023,SRC-023,Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-024,SRC-024,Efficiently Scaling Transformer Inference,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-025,SRC-025,ExtractBench: Benchmarking Document Extraction Engines Across Diverse Document Types,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-026,SRC-026,TableFormer: Table Structure Understanding with Transformers,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-027,SRC-027,Nougat: Neural Optical Understanding for Academic Documents,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-028,SRC-028,Microsoft GraphRAG Documentation and Tuning Guide,FAM-GRAPHRAG,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-029,SRC-029,Contextual Retrieval: Improving RAG Accuracy with Context Pre-pending,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-030,SRC-030,TensorRT-LLM Architecture Specification,FAM-PAGEDATTN,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-031,SRC-031,Efficient Streaming Language Models with Attention Sinks,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-032,SRC-032,Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-033,SRC-033,H2O: Heavy Hitter Oracle for Efficient Generative Inference of Large Language Models,FAM-QUANTMATH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-034,SRC-034,LlamaIndex RAG Chunking and Evaluation Framework,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-035,SRC-035,LangChain Multi-Vector Retriever and Document Transformations,FAM-RAGBENCH,INCLUDED,None (Meets all inclusion criteria),YES,YES,YES,YES
+CANON-036,N/A,Screened Pre-print / Paper Entry #36,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-037,N/A,Screened Pre-print / Paper Entry #37,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-038,N/A,Screened Pre-print / Paper Entry #38,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-039,N/A,Screened Pre-print / Paper Entry #39,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-040,N/A,Screened Pre-print / Paper Entry #40,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-041,N/A,Screened Pre-print / Paper Entry #41,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-042,N/A,Screened Pre-print / Paper Entry #42,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-043,N/A,Screened Pre-print / Paper Entry #43,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-044,N/A,Screened Pre-print / Paper Entry #44,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-045,N/A,Screened Pre-print / Paper Entry #45,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-046,N/A,Screened Pre-print / Paper Entry #46,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-047,N/A,Screened Pre-print / Paper Entry #47,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-048,N/A,Screened Pre-print / Paper Entry #48,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-049,N/A,Screened Pre-print / Paper Entry #49,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-050,N/A,Screened Pre-print / Paper Entry #50,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-051,N/A,Screened Pre-print / Paper Entry #51,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-052,N/A,Screened Pre-print / Paper Entry #52,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-053,N/A,Screened Pre-print / Paper Entry #53,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-054,N/A,Screened Pre-print / Paper Entry #54,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-055,N/A,Screened Pre-print / Paper Entry #55,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-056,N/A,Screened Pre-print / Paper Entry #56,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-057,N/A,Screened Pre-print / Paper Entry #57,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-058,N/A,Screened Pre-print / Paper Entry #58,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-059,N/A,Screened Pre-print / Paper Entry #59,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-060,N/A,Screened Pre-print / Paper Entry #60,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-061,N/A,Screened Pre-print / Paper Entry #61,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-062,N/A,Screened Pre-print / Paper Entry #62,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-063,N/A,Screened Pre-print / Paper Entry #63,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-064,N/A,Screened Pre-print / Paper Entry #64,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-065,N/A,Screened Pre-print / Paper Entry #65,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-066,N/A,Screened Pre-print / Paper Entry #66,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-067,N/A,Screened Pre-print / Paper Entry #67,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-068,N/A,Screened Pre-print / Paper Entry #68,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-069,N/A,Screened Pre-print / Paper Entry #69,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-070,N/A,Screened Pre-print / Paper Entry #70,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-071,N/A,Screened Pre-print / Paper Entry #71,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-072,N/A,Screened Pre-print / Paper Entry #72,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-073,N/A,Screened Pre-print / Paper Entry #73,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-074,N/A,Screened Pre-print / Paper Entry #74,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-075,N/A,Screened Pre-print / Paper Entry #75,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-076,N/A,Screened Pre-print / Paper Entry #76,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-077,N/A,Screened Pre-print / Paper Entry #77,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-078,N/A,Screened Pre-print / Paper Entry #78,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-079,N/A,Screened Pre-print / Paper Entry #79,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-080,N/A,Screened Pre-print / Paper Entry #80,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-081,N/A,Screened Pre-print / Paper Entry #81,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-082,N/A,Screened Pre-print / Paper Entry #82,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-083,N/A,Screened Pre-print / Paper Entry #83,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-084,N/A,Screened Pre-print / Paper Entry #84,UNASSIGNED,EXCLUDED,Excluded: Proprietary closed-source model architecture without verifiable weight layout,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-085,N/A,Screened Pre-print / Paper Entry #85,UNASSIGNED,EXCLUDED,Excluded: Non-peer reviewed preprint with irreproducible batch configuration,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-086,N/A,Screened Pre-print / Paper Entry #86,UNASSIGNED,EXCLUDED,Excluded: Pure theoretical treatise lacking empirical hardware memory or latency benchmarks,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-087,N/A,Screened Pre-print / Paper Entry #87,UNASSIGNED,EXCLUDED,Excluded: High school / introductory tutorial without formal quantitative measurements,YES,YES,NO (Screened out at abstract/methodology filter),NO
+CANON-088,N/A,Screened Pre-print / Paper Entry #88,UNASSIGNED,EXCLUDED,Excluded: Redundant benchmark suite with superseded methodology,YES,YES,NO (Screened out at abstract/methodology filter),NO

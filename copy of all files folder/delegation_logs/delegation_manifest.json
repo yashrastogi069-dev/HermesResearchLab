@@ -1,0 +1,52 @@
+[
+  {
+    "task_id": "DEL-001",
+    "assignee": "@research-librarian",
+    "goal": "Multi-channel candidate harvest & source registry construction",
+    "status": "COMPLETED",
+    "deliverables": [
+      "search_results.json",
+      "raw_records.csv",
+      "deduplication_log.csv",
+      "sources.json"
+    ]
+  },
+  {
+    "task_id": "DEL-002",
+    "assignee": "@researcher",
+    "goal": "Context scaling and empirical RAG failure analysis",
+    "status": "COMPLETED",
+    "deliverables": [
+      "findings_researcher.md"
+    ]
+  },
+  {
+    "task_id": "DEL-003",
+    "assignee": "@technical-quantitative-analyst",
+    "goal": "Block quantization mathematics & KV cache derivations",
+    "status": "COMPLETED",
+    "deliverables": [
+      "findings_technical_analyst.md"
+    ]
+  },
+  {
+    "task_id": "DEL-004",
+    "assignee": "@research-head",
+    "goal": "Evidence synthesis, referential integrity verification (Gate G6)",
+    "status": "COMPLETED",
+    "deliverables": [
+      "report.md",
+      "claim_evidence_matrix.csv",
+      "run_manifest.json"
+    ]
+  },
+  {
+    "task_id": "DEL-005",
+    "assignee": "@chief-reviewer",
+    "goal": "Adversarial audit & Gate G7 peer review certification",
+    "status": "COMPLETED",
+    "deliverables": [
+      "review.md"
+    ]
+  }
+]

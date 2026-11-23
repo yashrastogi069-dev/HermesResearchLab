@@ -132,15 +132,12 @@ def main():
         except Exception as e:
             print(f"[WARN] Failed to write report {args.output_report}: {e}", file=sys.stderr)
 
-    print("
-Notice: Network availability (HTTP 200) does NOT prove claim support or source authenticity.")
+    print("\nNotice: Network availability (HTTP 200) does NOT prove claim support or source authenticity.")
     if failures:
-        print(f"
-[FAIL] Gate 4 Audit: {len(failures)} source(s) unreachable or malformed.", file=sys.stderr)
+        print(f"\n[FAIL] Gate 4 Audit: {len(failures)} source(s) unreachable or malformed.", file=sys.stderr)
         sys.exit(1)
     else:
-        print(f"
-[PASS] All {len(sources)} canonical URL(s) reachability verified or classified.")
+        print(f"\n[PASS] All {len(sources)} canonical URL(s) reachability verified or classified.")
         sys.exit(0)
 
 
