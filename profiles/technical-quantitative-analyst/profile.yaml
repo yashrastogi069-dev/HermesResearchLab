@@ -1,0 +1,17 @@
+description: Technical Analyst — Conducts technical and quantitative 
+  investigations, independently checks mathematical calculations, evaluates 
+  statistical evidence, designs reproducible benchmarks, analyses datasets and 
+  examines hardware, software and computational performance. Separates published
+  benchmark results, independently reproduced findings, scenario estimates and 
+  unverified claims, documenting assumptions and experimental limitations.
+description_auto: false
+ui_meta:
+  hermes-bots:
+    shape: blobatar
+    imageKind: shape
+    title: Technical Analyst
+    created: 1795348893704
+    sectionId: sec-mwqjdwmh-3alhs
+    sectionName: Research Lab
+_ui_meta_revisions:
+  hermes-bots: 2

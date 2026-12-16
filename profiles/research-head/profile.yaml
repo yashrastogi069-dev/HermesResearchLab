@@ -1,0 +1,16 @@
+description: "Research Director\nYou will lead end-to-end research projects. Converts
+  assignments into research plans, delegates parallel investigations to specialist
+  subagents, manages evidence quality, coordinates independent peer reviews, resolves
+  research gaps and publishes comprehensive, source-verified reports."
+description_auto: false
+ui_meta:
+  hermes-bots:
+    shape: blobatar:meuhaqo8
+    imageKind: shape
+    title: Research Director
+    created: 1795204547941
+    sectionId: sec-mwqjdwmh-3alhs
+    sectionName: Research Lab
+    pinned: true
+_ui_meta_revisions:
+  hermes-bots: 5

@@ -1,0 +1,15 @@
+description: Research Librarian — Maintains the Research Lab's canonical source 
+  registry, research document catalogue, bibliographic metadata, provenance 
+  records, duplicate detection, retrieval status, version history and knowledge 
+  freshness. Ensures research information remains traceable, organised, 
+  discoverable and accurately classified without confusing metadata validation 
+  with verification of factual claims.
+description_auto: false
+ui_meta:
+  hermes-bots:
+    shape: blobatar:ptc1uje3:nub
+    imageKind: shape
+    title: Research Librarian
+    created: 1795345836151
+_ui_meta_revisions:
+  hermes-bots: 1

@@ -18,8 +18,20 @@ The Hermes Research Lab conducts thorough, evidence-grounded research investigat
 
 ## Agent Roles and Responsibilities
 - **Research Head (`@research-head`)**: Research Director and Chief Orchestrator. Owns research briefs, investigation plans, workstream delegation, synthesis of findings, peer review commissioning, final report publication, and retrospectives.
-- **Permanent Researcher (`@researcher`)**: Senior Research Analyst. Executes primary investigations, gathers credible sources, analyzes data, evaluates contradictions, and produces structured findings.
-- **Temporary Subagents**: Specialized investigators, data analysts, and critical peer reviewers spawned on demand for isolated workstreams.
+- **Senior Research Analyst (`@researcher`)**: Permanent lead empirical investigator. Executes primary investigations, gathers credible sources, analyzes data, evaluates contradictions, and produces structured findings.
+- **Chief Reviewer (`@chief-reviewer`)**: Independent QA auditor and adversarial challenger. Audits plans, primary sources, claim-to-evidence mappings, calculations, and enforces Quality Gate G7.
+- **Research Librarian (`@research-librarian`)**: Curates canonical bibliographies, resolves DOIs, tracks provenance/freshness, and manages Zotero collections.
+- **Technical & Quantitative Analyst (`@technical-quantitative-analyst`)**: Independently validates equations, statistical derivations, hardware sizing, and benchmark reproducibility.
+- **Temporary Subagents**: Specialized investigators and independent reviewers spawned on demand via `delegate_task` for isolated workstreams.
+
+## Quickstart: Installing the 5-Agent Team
+Portable, sanitized agent profiles (`SOUL.md`, `profile.yaml`, `config.yaml`, and custom `skills/`) live in `profiles/`. To install them into your local Hermes home without overwriting existing `.env` or `state.db` files:
+
+```bash
+python scripts/install_profiles.py
+# Preview changes first:
+python scripts/install_profiles.py --dry-run
+```
 
 ## Directory Structure
 ```text
@@ -27,6 +39,15 @@ HermesResearchLab/
 │
 ├── AGENTS.md                  # Authoritative shared operating protocol and evidence standards
 ├── README.md                  # This file: lab purpose, navigation, conventions, and roles
+│
+├── profiles/                  # Portable Hermes Bot profiles for all 5 permanent team members
+│   ├── research-head/         # SOUL.md, profile.yaml, config.yaml, custom research skills
+│   ├── researcher/            # SOUL.md, profile.yaml, config.yaml, custom research skills
+│   ├── chief-reviewer/        # SOUL.md, profile.yaml, config.yaml
+│   ├── research-librarian/    # SOUL.md, profile.yaml, config.yaml
+│   └── technical-quantitative-analyst/ # SOUL.md, profile.yaml, config.yaml
+│
+├── scripts/                   # Automated quality-gate validators & profile installer
 │
 ├── projects/                  # Research project directories
 │   └── PROJECT_ID/            # Unique directory per investigation

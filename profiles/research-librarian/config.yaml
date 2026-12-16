@@ -1,0 +1,44 @@
+# Portable Hermes profile configuration for @research-librarian
+# Run `python scripts/install_profiles.py` to install into your local Hermes profiles directory.
+_config_version: 56
+model:
+  default: gemini-3.8-flash-high
+  provider: antigravity-oauth
+  base_url: agy://local
+  api_mode: chat_completions
+terminal:
+  backend: local
+  cwd: ${HERMES_RESEARCH_LAB_DIR}
+  timeout: 180
+  home_mode: auto
+  lifetime_seconds: 300
+code_execution:
+  timeout: 300
+  max_tool_calls: 50
+plugins:
+  enabled:
+    - antigravity-oauth
+    - tavily-plugin
+  auto_apply: true
+mcp_servers:
+  zotero:
+    command: zotero-mcp
+    args: []
+    lazy: true
+    idle_timeout_seconds: 60
+    env:
+      ZOTERO_LOCAL: 'true'
+      ZOTERO_MCP_TOOLSETS: none
+    tools:
+      include:
+        - zotero_search_items
+        - zotero_advanced_search
+        - zotero_get_collections
+        - zotero_get_collection_items
+        - zotero_get_item_metadata
+        - zotero_get_item_fulltext
+        - zotero_read_pdf_pages
+        - zotero_get_annotations
+        - zotero_export_bibliography
+      prompts: false
+      resources: false

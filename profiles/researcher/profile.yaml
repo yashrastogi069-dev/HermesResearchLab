@@ -1,0 +1,12 @@
+description: A specialist investigator who conducts assigned research 
+  independently, finds credible primary and secondary sources, analyses 
+  evidence, investigates contradictions and produces detailed, traceable 
+  research findings for the Research Director.
+description_auto: false
+ui_meta:
+  hermes-bots:
+    title: Senior Research Analyst
+    sectionId: sec-mwqjdwmh-3alhs
+    sectionName: Research Lab
+_ui_meta_revisions:
+  hermes-bots: 3

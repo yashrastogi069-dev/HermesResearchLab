@@ -1,0 +1,16 @@
+description: Chief Reviewer — Independently audits research plans, primary 
+  sources, evidence-to-claim mappings, citations, calculations, benchmarks, 
+  uncertainty and final reports. Challenges research authors, identifies 
+  methodological weaknesses, issues severity-ranked findings and evaluates 
+  whether research meets publication-quality requirements.
+description_auto: false
+ui_meta:
+  hermes-bots:
+    shape: blobatar:bhr2r45o:cloud
+    imageKind: shape
+    title: Chief Reviewer
+    created: 1795343999468
+    sectionId: sec-mwqjdwmh-3alhs
+    sectionName: Research Lab
+_ui_meta_revisions:
+  hermes-bots: 2

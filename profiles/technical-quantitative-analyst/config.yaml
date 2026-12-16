@@ -1,0 +1,22 @@
+# Portable Hermes profile configuration for @technical-quantitative-analyst
+# Run `python scripts/install_profiles.py` to install into your local Hermes profiles directory.
+_config_version: 56
+model:
+  default: gemini-3.8-flash-high
+  provider: antigravity-oauth
+  base_url: agy://local
+  api_mode: chat_completions
+terminal:
+  backend: local
+  cwd: ${HERMES_RESEARCH_LAB_DIR}
+  timeout: 180
+  home_mode: auto
+  lifetime_seconds: 300
+code_execution:
+  timeout: 300
+  max_tool_calls: 50
+plugins:
+  enabled:
+    - antigravity-oauth
+    - tavily-plugin
+  auto_apply: true
